@@ -79,7 +79,7 @@ def build_banner_url(player_data, is_banned=False):
         f"&level={level}"
         f"&guild={encoded_guild}"
         f"&pinId={pin_id}"
-        f"&celebrity=0"
+        f"&celebrity=32768"
         f"&primeLevel={prime_level}"
         f"&frame=true"
     )
