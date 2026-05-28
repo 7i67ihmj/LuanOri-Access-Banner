@@ -81,7 +81,7 @@ def build_banner_url(player_data, is_banned=False):
         f"&pinId={pin_id}"
         f"&celebrity=0"
         f"&primeLevel={prime_level}"
-        f"&frame=false"
+        f"&frame=true"
     )
     return banner_url
 
